@@ -7660,6 +7660,16 @@
         "isAutomotiveSafe": true,
         "contentType": "conceptual",
         "audioSummary": "Responsible-Disclosure-Then-Release"
+      },
+      {
+        "id": "ai-research-ethics-research-model-release-canonical-case-studies",
+        "title": "Canonical Case Studies",
+        "durationSeconds": 309,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_research_ethics_research_model_release_canonical_case_studies.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-research-ethics/research-model-release/canonical-case-studies.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn how to build defensible AI research ethics by anchoring work in written protocols, engineering protections, and sustaining integrity through publication and beyond."
       }
     ]
   },
@@ -16686,6 +16696,16 @@
         "audioSummary": "Data-lineage implication under BCBS 239 requires organizations to build defensible data governance through policy-backed controls integrated into platforms, not just documentation."
       },
       {
+        "id": "data-governance-bcbs-239-assessment-pattern",
+        "title": "Assessment Pattern",
+        "durationSeconds": 284,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/data_governance_bcbs_239_assessment_pattern.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/data-governance/bcbs-239/assessment-pattern.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn the practical seven-step operating pattern for implementing defensible data governance under BCBS 239 and other regulations."
+      },
+      {
         "id": "data-governance-bcbs-239-remediation-discipline",
         "title": "Remediation Discipline",
         "durationSeconds": 287,
@@ -24940,6 +24960,16 @@
         "isAutomotiveSafe": true,
         "contentType": "conceptual",
         "audioSummary": "Learn how to reason about Claude pricing, model tiers, and the production decisions that determine whether your AI feature ships successfully and stays cost-effective."
+      },
+      {
+        "id": "anthropic-claude-claude-pricing-pricing-structure",
+        "title": "Pricing Structure",
+        "durationSeconds": 237,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/anthropic_claude_claude_pricing_pricing_structure.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/anthropic-claude/claude-pricing/pricing-structure.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Master the decision chain for building Claude-backed features in production: model selection, prompt design, tool wiring, context strategy, evaluation, and operational deployment."
       },
       {
         "id": "anthropic-claude-claude-pricing-tier-differences",
@@ -41126,6 +41156,16 @@
         "audioSummary": "Learn how leader-follower replication keeps vector databases highly available and reliable by synchronizing data across multiple nodes with configurable consistency guarantees."
       },
       {
+        "id": "ai-vector-databases-vdb-replication-multi-leader",
+        "title": "Multi-Leader Replication",
+        "durationSeconds": 221,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_vector_databases_vdb_replication_multi_leader.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-vector-databases/vdb-replication/multi-leader.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Multi-leader replication in vector databases enables high availability by allowing writes to multiple nodes simultaneously, requiring careful tuning of consistency factors and shard counts to balance reliability, latency, and cost."
+      },
+      {
         "id": "ai-vector-databases-vdb-replication-consistency-models",
         "title": "Consistency Models for Vectors",
         "durationSeconds": 264,
@@ -41834,6 +41874,74 @@
         "isAutomotiveSafe": true,
         "contentType": "conceptual",
         "audioSummary": "Production ROS 2 Patterns"
+      }
+    ]
+  },
+  {
+    "id": "ai-voice-whisper-open-asr",
+    "title": "Whisper Open Asr",
+    "description": "Learn how Whisper and open-source ASR models power real voice agents, why the details matter for latency and user experience, and what production patterns separate magical systems from broken ones.",
+    "category": "AI Voice",
+    "lessons": [
+      {
+        "id": "ai-voice-whisper-open-asr-whisper-asr-fundamentals",
+        "title": "Whisper ASR Fundamentals",
+        "durationSeconds": 276,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_whisper_asr_fundamentals.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/whisper-asr-fundamentals.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn how Whisper and open-source ASR models power real voice agents, why the details matter for latency and user experience, and what production patterns separate magical systems from broken ones."
+      },
+      {
+        "id": "ai-voice-whisper-open-asr-running-faster-whisper",
+        "title": "Running faster-whisper in Production",
+        "durationSeconds": 258,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_running_faster_whisper.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/running-faster-whisper.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn how to deploy faster-whisper for speech recognition in production voice systems, optimizing for latency, accuracy, and real-world audio quality."
+      },
+      {
+        "id": "ai-voice-whisper-open-asr-distil-whisper-and-turbo",
+        "title": "Distil-Whisper & large-v3-turbo",
+        "durationSeconds": 296,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_distil_whisper_and_turbo.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/distil-whisper-and-turbo.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn how to use Distil-Whisper and large-v3-turbo for fast, efficient speech-to-text in real voice applications, balancing latency, accuracy, and cost."
+      },
+      {
+        "id": "ai-voice-whisper-open-asr-nvidia-parakeet-canary",
+        "title": "NVIDIA Parakeet & Canary",
+        "durationSeconds": 244,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_nvidia_parakeet_canary.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/nvidia-parakeet-canary.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn how NVIDIA Parakeet and Canary models power real-time speech recognition systems with practical patterns for latency, accuracy, and production reliability."
+      },
+      {
+        "id": "ai-voice-whisper-open-asr-gpu-serving-batching",
+        "title": "GPU Serving & Batched Inference",
+        "durationSeconds": 293,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_gpu_serving_batching.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/gpu-serving-batching.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn how to serve Whisper speech recognition models efficiently on GPUs using batching and practical production patterns for real voice applications."
+      },
+      {
+        "id": "ai-voice-whisper-open-asr-fine-tuning-whisper",
+        "title": "Fine-Tuning Whisper on Domain Audio",
+        "durationSeconds": 310,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_fine_tuning_whisper.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/fine-tuning-whisper.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Fine-tune Whisper speech recognition on your domain's real audio to build voice agents that feel natural, respond fast, and don't mispronounce critical details."
       }
     ]
   },
@@ -53592,70 +53700,70 @@
     ]
   },
   {
-    "id": "ai-voice-whisper-open-asr",
-    "title": "Whisper Open Asr",
-    "description": "Learn how Whisper and open-source ASR models power real voice agents, why the details matter for latency and user experience, and what production patterns separate magical systems from broken ones.",
-    "category": "AI Voice",
+    "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting",
+    "title": "Fine Tune Vs RAG Vs Prompting",
+    "description": "Learn the customization ladder: a decision framework for choosing between prompting, retrieval-augmented generation, and fine-tuning to adapt AI models for your specific needs.",
+    "category": "AI Fine Tuning",
     "lessons": [
       {
-        "id": "ai-voice-whisper-open-asr-whisper-asr-fundamentals",
-        "title": "Whisper ASR Fundamentals",
-        "durationSeconds": 276,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_whisper_asr_fundamentals.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/whisper-asr-fundamentals.html",
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-customization-options-overview",
+        "title": "The Customization Ladder",
+        "durationSeconds": 254,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_customization_options_overview.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/customization-options-overview.html",
         "isAutomotiveSafe": true,
         "contentType": "conceptual",
-        "audioSummary": "Learn how Whisper and open-source ASR models power real voice agents, why the details matter for latency and user experience, and what production patterns separate magical systems from broken ones."
+        "audioSummary": "Learn the customization ladder: a decision framework for choosing between prompting, retrieval-augmented generation, and fine-tuning to adapt AI models for your specific needs."
       },
       {
-        "id": "ai-voice-whisper-open-asr-running-faster-whisper",
-        "title": "Running faster-whisper in Production",
-        "durationSeconds": 258,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_running_faster_whisper.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/running-faster-whisper.html",
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-cost-latency-tradeoffs",
+        "title": "Cost & Latency Tradeoffs",
+        "durationSeconds": 279,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_cost_latency_tradeoffs.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/cost-latency-tradeoffs.html",
         "isAutomotiveSafe": true,
-        "contentType": "code",
-        "audioSummary": "Learn how to deploy faster-whisper for speech recognition in production voice systems, optimizing for latency, accuracy, and real-world audio quality."
+        "contentType": "conceptual",
+        "audioSummary": "Learn when to fine-tune models versus using RAG or prompting, and how to measure the tradeoffs in cost, latency, and quality."
       },
       {
-        "id": "ai-voice-whisper-open-asr-distil-whisper-and-turbo",
-        "title": "Distil-Whisper & large-v3-turbo",
-        "durationSeconds": 296,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_distil_whisper_and_turbo.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/distil-whisper-and-turbo.html",
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-rag-vs-tuning-for-knowledge",
+        "title": "RAG vs Tuning for Knowledge",
+        "durationSeconds": 280,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_rag_vs_tuning_for_knowledge.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/rag-vs-tuning-for-knowledge.html",
         "isAutomotiveSafe": true,
-        "contentType": "code",
-        "audioSummary": "Learn how to use Distil-Whisper and large-v3-turbo for fast, efficient speech-to-text in real voice applications, balancing latency, accuracy, and cost."
+        "contentType": "conceptual",
+        "audioSummary": "Learn when to fine-tune models versus use RAG or prompting by understanding the trade-offs, production patterns, and evaluation discipline that separates working systems from wasted GPU time."
       },
       {
-        "id": "ai-voice-whisper-open-asr-nvidia-parakeet-canary",
-        "title": "NVIDIA Parakeet & Canary",
-        "durationSeconds": 244,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_nvidia_parakeet_canary.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/nvidia-parakeet-canary.html",
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-tuning-for-style-and-format",
+        "title": "Tuning for Style & Format",
+        "durationSeconds": 255,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_tuning_for_style_and_format.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/tuning-for-style-and-format.html",
         "isAutomotiveSafe": true,
-        "contentType": "code",
-        "audioSummary": "Learn how NVIDIA Parakeet and Canary models power real-time speech recognition systems with practical patterns for latency, accuracy, and production reliability."
+        "contentType": "conceptual",
+        "audioSummary": "Learn when and how to fine-tune AI models for consistent style and format versus using prompting or retrieval, and how to measure whether tuning actually works."
       },
       {
-        "id": "ai-voice-whisper-open-asr-gpu-serving-batching",
-        "title": "GPU Serving & Batched Inference",
-        "durationSeconds": 293,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_gpu_serving_batching.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/gpu-serving-batching.html",
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-hybrid-rag-plus-tuning",
+        "title": "Hybrid: RAG Plus Tuning",
+        "durationSeconds": 268,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_hybrid_rag_plus_tuning.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/hybrid-rag-plus-tuning.html",
         "isAutomotiveSafe": true,
-        "contentType": "code",
-        "audioSummary": "Learn how to serve Whisper speech recognition models efficiently on GPUs using batching and practical production patterns for real voice applications."
+        "contentType": "conceptual",
+        "audioSummary": "Learn when and how to combine fine-tuning and retrieval-augmented generation for optimal model customization, and master the production practices that separate reliable systems from failed experiments."
       },
       {
-        "id": "ai-voice-whisper-open-asr-fine-tuning-whisper",
-        "title": "Fine-Tuning Whisper on Domain Audio",
-        "durationSeconds": 310,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_voice_whisper_open_asr_fine_tuning_whisper.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-voice/whisper-open-asr/fine-tuning-whisper.html",
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-decision-framework-case-studies",
+        "title": "Decision Case Studies",
+        "durationSeconds": 297,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_decision_framework_case_studies.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/decision-framework-case-studies.html",
         "isAutomotiveSafe": true,
-        "contentType": "code",
-        "audioSummary": "Fine-tune Whisper speech recognition on your domain's real audio to build voice agents that feel natural, respond fast, and don't mispronounce critical details."
+        "contentType": "conceptual",
+        "audioSummary": "Learn when and how to run controlled experiments comparing prompting, retrieval, and fine-tuning to pick the right customization strategy for your AI model."
       }
     ]
   }
