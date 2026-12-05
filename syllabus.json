@@ -41946,6 +41946,74 @@
     ]
   },
   {
+    "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting",
+    "title": "Fine Tune Vs RAG Vs Prompting",
+    "description": "Learn the customization ladder: a decision framework for choosing between prompting, retrieval-augmented generation, and fine-tuning to adapt AI models for your specific needs.",
+    "category": "AI Fine Tuning",
+    "lessons": [
+      {
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-customization-options-overview",
+        "title": "The Customization Ladder",
+        "durationSeconds": 254,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_customization_options_overview.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/customization-options-overview.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn the customization ladder: a decision framework for choosing between prompting, retrieval-augmented generation, and fine-tuning to adapt AI models for your specific needs."
+      },
+      {
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-cost-latency-tradeoffs",
+        "title": "Cost & Latency Tradeoffs",
+        "durationSeconds": 279,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_cost_latency_tradeoffs.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/cost-latency-tradeoffs.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn when to fine-tune models versus using RAG or prompting, and how to measure the tradeoffs in cost, latency, and quality."
+      },
+      {
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-rag-vs-tuning-for-knowledge",
+        "title": "RAG vs Tuning for Knowledge",
+        "durationSeconds": 280,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_rag_vs_tuning_for_knowledge.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/rag-vs-tuning-for-knowledge.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn when to fine-tune models versus use RAG or prompting by understanding the trade-offs, production patterns, and evaluation discipline that separates working systems from wasted GPU time."
+      },
+      {
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-tuning-for-style-and-format",
+        "title": "Tuning for Style & Format",
+        "durationSeconds": 255,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_tuning_for_style_and_format.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/tuning-for-style-and-format.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn when and how to fine-tune AI models for consistent style and format versus using prompting or retrieval, and how to measure whether tuning actually works."
+      },
+      {
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-hybrid-rag-plus-tuning",
+        "title": "Hybrid: RAG Plus Tuning",
+        "durationSeconds": 268,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_hybrid_rag_plus_tuning.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/hybrid-rag-plus-tuning.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn when and how to combine fine-tuning and retrieval-augmented generation for optimal model customization, and master the production practices that separate reliable systems from failed experiments."
+      },
+      {
+        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-decision-framework-case-studies",
+        "title": "Decision Case Studies",
+        "durationSeconds": 297,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_decision_framework_case_studies.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/decision-framework-case-studies.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn when and how to run controlled experiments comparing prompting, retrieval, and fine-tuning to pick the right customization strategy for your AI model."
+      }
+    ]
+  },
+  {
     "id": "ai-hardware-nvidia-h100",
     "title": "Nvidia H100",
     "description": "H100 Architecture",
@@ -53700,70 +53768,20 @@
     ]
   },
   {
-    "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting",
-    "title": "Fine Tune Vs RAG Vs Prompting",
-    "description": "Learn the customization ladder: a decision framework for choosing between prompting, retrieval-augmented generation, and fine-tuning to adapt AI models for your specific needs.",
-    "category": "AI Fine Tuning",
+    "id": "ai-observability-llm-observability-vs-apm",
+    "title": "LLM Observability Vs Apm",
+    "description": "Traditional APM tools miss what matters in LLM applications\u2014token usage, prompt versions, nondeterministic outputs, and silent quality regressions\u2014so you need a fourth pillar of observability built around evaluation and deliberate measurement decisions.",
+    "category": "AI Observability",
     "lessons": [
       {
-        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-customization-options-overview",
-        "title": "The Customization Ladder",
-        "durationSeconds": 254,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_customization_options_overview.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/customization-options-overview.html",
+        "id": "ai-observability-llm-observability-vs-apm-why-apm-falls-short",
+        "title": "Why APM Falls Short for LLM Apps",
+        "durationSeconds": 267,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_why_apm_falls_short.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/why-apm-falls-short.html",
         "isAutomotiveSafe": true,
         "contentType": "conceptual",
-        "audioSummary": "Learn the customization ladder: a decision framework for choosing between prompting, retrieval-augmented generation, and fine-tuning to adapt AI models for your specific needs."
-      },
-      {
-        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-cost-latency-tradeoffs",
-        "title": "Cost & Latency Tradeoffs",
-        "durationSeconds": 279,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_cost_latency_tradeoffs.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/cost-latency-tradeoffs.html",
-        "isAutomotiveSafe": true,
-        "contentType": "conceptual",
-        "audioSummary": "Learn when to fine-tune models versus using RAG or prompting, and how to measure the tradeoffs in cost, latency, and quality."
-      },
-      {
-        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-rag-vs-tuning-for-knowledge",
-        "title": "RAG vs Tuning for Knowledge",
-        "durationSeconds": 280,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_rag_vs_tuning_for_knowledge.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/rag-vs-tuning-for-knowledge.html",
-        "isAutomotiveSafe": true,
-        "contentType": "conceptual",
-        "audioSummary": "Learn when to fine-tune models versus use RAG or prompting by understanding the trade-offs, production patterns, and evaluation discipline that separates working systems from wasted GPU time."
-      },
-      {
-        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-tuning-for-style-and-format",
-        "title": "Tuning for Style & Format",
-        "durationSeconds": 255,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_tuning_for_style_and_format.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/tuning-for-style-and-format.html",
-        "isAutomotiveSafe": true,
-        "contentType": "conceptual",
-        "audioSummary": "Learn when and how to fine-tune AI models for consistent style and format versus using prompting or retrieval, and how to measure whether tuning actually works."
-      },
-      {
-        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-hybrid-rag-plus-tuning",
-        "title": "Hybrid: RAG Plus Tuning",
-        "durationSeconds": 268,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_hybrid_rag_plus_tuning.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/hybrid-rag-plus-tuning.html",
-        "isAutomotiveSafe": true,
-        "contentType": "conceptual",
-        "audioSummary": "Learn when and how to combine fine-tuning and retrieval-augmented generation for optimal model customization, and master the production practices that separate reliable systems from failed experiments."
-      },
-      {
-        "id": "ai-fine-tuning-fine-tune-vs-rag-vs-prompting-decision-framework-case-studies",
-        "title": "Decision Case Studies",
-        "durationSeconds": 297,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_fine_tuning_fine_tune_vs_rag_vs_prompting_decision_framework_case_studies.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-fine-tuning/fine-tune-vs-rag-vs-prompting/decision-framework-case-studies.html",
-        "isAutomotiveSafe": true,
-        "contentType": "conceptual",
-        "audioSummary": "Learn when and how to run controlled experiments comparing prompting, retrieval, and fine-tuning to pick the right customization strategy for your AI model."
+        "audioSummary": "Traditional APM tools miss what matters in LLM applications\u2014token usage, prompt versions, nondeterministic outputs, and silent quality regressions\u2014so you need a fourth pillar of observability built around evaluation and deliberate measurement decisions."
       }
     ]
   }
