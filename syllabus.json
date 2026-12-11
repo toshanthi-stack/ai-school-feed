@@ -42014,6 +42014,74 @@
     ]
   },
   {
+    "id": "ai-observability-llm-observability-vs-apm",
+    "title": "LLM Observability Vs Apm",
+    "description": "Traditional APM tools miss what matters in LLM applications\u2014token usage, prompt versions, nondeterministic outputs, and silent quality regressions\u2014so you need a fourth pillar of observability built around evaluation and deliberate measurement decisions.",
+    "category": "AI Observability",
+    "lessons": [
+      {
+        "id": "ai-observability-llm-observability-vs-apm-why-apm-falls-short",
+        "title": "Why APM Falls Short for LLM Apps",
+        "durationSeconds": 267,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_why_apm_falls_short.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/why-apm-falls-short.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Traditional APM tools miss what matters in LLM applications\u2014token usage, prompt versions, nondeterministic outputs, and silent quality regressions\u2014so you need a fourth pillar of observability built around evaluation and deliberate measurement decisions."
+      },
+      {
+        "id": "ai-observability-llm-observability-vs-apm-four-pillars-ai-observability",
+        "title": "The Four Pillars of AI Observability",
+        "durationSeconds": 235,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_four_pillars_ai_observability.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/four-pillars-ai-observability.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "The four pillars of AI observability\u2014traces, metrics, evaluation, and alerts\u2014help you detect silent failures in LLM apps and ship changes safely."
+      },
+      {
+        "id": "ai-observability-llm-observability-vs-apm-genai-signals-and-attributes",
+        "title": "GenAI Signals: Spans, Metrics, Events",
+        "durationSeconds": 272,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_genai_signals_and_attributes.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/genai-signals-and-attributes.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn to instrument LLM applications with GenAI signals\u2014spans, metrics, and events\u2014to catch quality regressions and control costs instead of shipping blindly."
+      },
+      {
+        "id": "ai-observability-llm-observability-vs-apm-instrumenting-first-llm-service",
+        "title": "Instrumenting Your First LLM Service",
+        "durationSeconds": 242,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_instrumenting_first_llm_service.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/instrumenting-first-llm-service.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn how to instrument your first LLM service with OpenTelemetry to capture token usage, model versions, and quality metrics so you can detect regressions before users do."
+      },
+      {
+        "id": "ai-observability-llm-observability-vs-apm-unifying-apm-and-llm-telemetry",
+        "title": "Unifying APM and LLM Telemetry",
+        "durationSeconds": 252,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_unifying_apm_and_llm_telemetry.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/unifying-apm-and-llm-telemetry.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Unifying APM and LLM telemetry means extending traditional application monitoring with AI-specific measurements like token usage and output quality to catch silent failures in production LLM systems."
+      },
+      {
+        "id": "ai-observability-llm-observability-vs-apm-observability-architecture-choices",
+        "title": "Choosing an Observability Architecture",
+        "durationSeconds": 230,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_observability_architecture_choices.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/observability-architecture-choices.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Design your observability architecture for AI apps by treating every LLM change like a code deploy, requiring traces to explain it and evals to defend it."
+      }
+    ]
+  },
+  {
     "id": "ai-hardware-nvidia-h100",
     "title": "Nvidia H100",
     "description": "H100 Architecture",
@@ -53768,20 +53836,70 @@
     ]
   },
   {
-    "id": "ai-observability-llm-observability-vs-apm",
-    "title": "LLM Observability Vs Apm",
-    "description": "Traditional APM tools miss what matters in LLM applications\u2014token usage, prompt versions, nondeterministic outputs, and silent quality regressions\u2014so you need a fourth pillar of observability built around evaluation and deliberate measurement decisions.",
-    "category": "AI Observability",
+    "id": "ai-data-engineering-data-centric-ai",
+    "title": "Data Centric AI",
+    "description": "Data-centric AI means treating datasets as versioned, tested software artifacts with strict quality contracts rather than endlessly tuning models on messy data.",
+    "category": "AI Data Engineering",
     "lessons": [
       {
-        "id": "ai-observability-llm-observability-vs-apm-why-apm-falls-short",
-        "title": "Why APM Falls Short for LLM Apps",
-        "durationSeconds": 267,
-        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_observability_llm_observability_vs_apm_why_apm_falls_short.m4a",
-        "visualContentUrl": "https://www.lillytechsystems.com/ai-observability/llm-observability-vs-apm/why-apm-falls-short.html",
+        "id": "ai-data-engineering-data-centric-ai-data-centric-ai-fundamentals",
+        "title": "Data-Centric AI Fundamentals",
+        "durationSeconds": 275,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_data_engineering_data_centric_ai_data_centric_ai_fundamentals.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-data-engineering/data-centric-ai/data-centric-ai-fundamentals.html",
         "isAutomotiveSafe": true,
         "contentType": "conceptual",
-        "audioSummary": "Traditional APM tools miss what matters in LLM applications\u2014token usage, prompt versions, nondeterministic outputs, and silent quality regressions\u2014so you need a fourth pillar of observability built around evaluation and deliberate measurement decisions."
+        "audioSummary": "Data-centric AI means treating datasets as versioned, tested software artifacts with strict quality contracts rather than endlessly tuning models on messy data."
+      },
+      {
+        "id": "ai-data-engineering-data-centric-ai-error-analysis-workflow",
+        "title": "The Error Analysis Workflow",
+        "durationSeconds": 220,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_data_engineering_data_centric_ai_error_analysis_workflow.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-data-engineering/data-centric-ai/error-analysis-workflow.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "The error analysis workflow is a systematic data-centric approach to improving AI systems by auditing and fixing datasets rather than endlessly tuning models."
+      },
+      {
+        "id": "ai-data-engineering-data-centric-ai-finding-label-errors-cleanlab",
+        "title": "Finding Label Errors with Cleanlab",
+        "durationSeconds": 262,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_data_engineering_data_centric_ai_finding_label_errors_cleanlab.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-data-engineering/data-centric-ai/finding-label-errors-cleanlab.html",
+        "isAutomotiveSafe": true,
+        "contentType": "code",
+        "audioSummary": "Learn how to use Cleanlab to systematically find mislabeled examples in your training data, a core practice in data-centric AI that often yields faster accuracy gains than model tuning."
+      },
+      {
+        "id": "ai-data-engineering-data-centric-ai-slice-based-evaluation",
+        "title": "Slice-Based Evaluation",
+        "durationSeconds": 246,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_data_engineering_data_centric_ai_slice_based_evaluation.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-data-engineering/data-centric-ai/slice-based-evaluation.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Slice-based evaluation is a data-centric approach to improving AI models by systematically fixing datasets and analyzing model performance across different data segments rather than endlessly tuning model architecture."
+      },
+      {
+        "id": "ai-data-engineering-data-centric-ai-data-iteration-loops",
+        "title": "Building Data Iteration Loops",
+        "durationSeconds": 271,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_data_engineering_data_centric_ai_data_iteration_loops.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-data-engineering/data-centric-ai/data-iteration-loops.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Learn how to build data iteration loops\u2014systematic workflows that catch label errors, audit data quality, and version datasets\u2014so your AI models improve through data improvement rather than endless tuning."
+      },
+      {
+        "id": "ai-data-engineering-data-centric-ai-data-centric-ai-at-scale",
+        "title": "Data-Centric Practice at Scale",
+        "durationSeconds": 243,
+        "audioUrl": "https://toshanthi-stack.github.io/ai-school-feed/audio/ai_data_engineering_data_centric_ai_data_centric_ai_at_scale.m4a",
+        "visualContentUrl": "https://www.lillytechsystems.com/ai-data-engineering/data-centric-ai/data-centric-ai-at-scale.html",
+        "isAutomotiveSafe": true,
+        "contentType": "conceptual",
+        "audioSummary": "Master data-centric AI at scale by treating datasets as versioned software artifacts with quality gates, lineage tracking, and automated checks instead of relying on model tuning alone."
       }
     ]
   }
